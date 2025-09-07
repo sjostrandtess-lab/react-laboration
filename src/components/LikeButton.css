@@ -1,0 +1,91 @@
+.like-button-container {
+    margin: 20px 0;
+    text-align: center;
+}
+
+.like-button {
+    background: linear-gradient(135deg, #83996B 0%, #6B8A52 100%);
+    border: none;
+    border-radius: 25px;
+    padding: 12px 24px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.like-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.like-button.liked {
+    background: linear-gradient(135deg, #F3E3C4 0%, #E8D5B7 100%);
+    color: #3D3636;
+    animation: pulse 0.6s ease-in-out;
+}
+
+.heart-icon {
+    font-size: 18px;
+    transition: transform 0.3s ease;
+}
+
+.like-button:hover .heart-icon {
+    transform: scale(1.2);
+}
+
+.like-text {
+    margin: 0 5px;
+}
+
+.like-count {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    padding: 2px 8px;
+    font-size: 14px;
+}
+
+.like-button.liked .like-count {
+    background: rgba(61, 54, 54, 0.2);
+}
+
+.like-message {
+    margin-top: 10px;
+    padding: 8px 16px;
+    background: #83996B;
+    color: white;
+    border-radius: 20px;
+    display: inline-block;
+    font-size: 14px;
+    animation: fadeInOut 2s ease-in-out;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+@keyframes fadeInOut {
+    0% { 
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    20% { 
+        opacity: 1;
+        transform: translateY(0);
+    }
+    80% { 
+        opacity: 1;
+        transform: translateY(0);
+    }
+    100% { 
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+}
